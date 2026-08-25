@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A colorful, responsive and accessible webpage demonstrating web performance and accessibility best practices.">
+  <title>VividWeb | Performance & Accessibility</title>
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="VividWeb home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Vivid<span>Web</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#performance">Performance</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">FAST • INCLUSIVE • MODERN</p>
+          <h1 id="hero-title">A brighter web for <span>everyone.</span></h1>
+          <p class="hero-text">
+            A polished static webpage designed to demonstrate semantic HTML,
+            efficient CSS, responsive layouts and practical accessibility.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#features">Explore features</a>
+            <a class="button secondary" href="#accessibility">Accessibility first</a>
+          </div>
+          <div class="quick-stats" aria-label="Project highlights">
+            <div><strong>100%</strong><span>Semantic structure</span></div>
+            <div><strong>0</strong><span>External libraries</span></div>
+            <div><strong>∞</strong><span>Inclusive potential</span></div>
+          </div>
+        </div>
+        <div class="visual-card" aria-label="Illustration showing performance and accessibility">
+          <div class="orbit orbit-a" aria-hidden="true"></div>
+          <div class="orbit orbit-b" aria-hidden="true"></div>
+          <div class="center-icon" aria-hidden="true">⚡</div>
+          <div class="float-card card-a"><span aria-hidden="true">♿</span> Accessible</div>
+          <div class="float-card card-b"><span aria-hidden="true">🚀</span> Optimized</div>
+          <div class="float-card card-c"><span aria-hidden="true">✓</span> Responsive</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="eyebrow">WHY IT MATTERS</p>
+        <h2 id="features-title">Built with purpose</h2>
+        <p>Good design is not only about appearance. It should also be fast, understandable and usable.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card pink">
+          <div class="icon" aria-hidden="true">♿</div>
+          <h3>Accessible</h3>
+          <p>Semantic landmarks, descriptive labels, visible focus states, strong contrast and keyboard-friendly navigation.</p>
+        </article>
+        <article class="feature-card purple">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>Performant</h3>
+          <p>Lightweight HTML and CSS, no unnecessary frameworks, efficient selectors and a minimal page payload.</p>
+        </article>
+        <article class="feature-card green">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>Responsive</h3>
+          <p>The layout adapts smoothly from large screens to phones while preserving readable spacing and hierarchy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="accessibility" class="section tinted" aria-labelledby="accessibility-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">ACCESSIBILITY</p>
+          <h2 id="accessibility-title">Designed so more people can use it.</h2>
+          <p class="lead">Accessibility improvements are built into the structure instead of being added as an afterthought.</p>
+          <ul class="check-list">
+            <li><span aria-hidden="true">✓</span> Skip link for keyboard and assistive-technology users</li>
+            <li><span aria-hidden="true">✓</span> Semantic header, nav, main, section, article and footer elements</li>
+            <li><span aria-hidden="true">✓</span> Descriptive link text and meaningful heading hierarchy</li>
+            <li><span aria-hidden="true">✓</span> Strong keyboard focus indicators and reduced-motion support</li>
+          </ul>
+        </div>
+        <aside class="access-panel" aria-label="Accessibility checklist summary">
+          <span class="panel-badge">A11Y</span>
+          <h3>Inclusive by default</h3>
+          <p>Clear structure + keyboard support + readable contrast = a better experience.</p>
+          <div class="meter"><span></span></div>
+          <small>Accessibility practices demonstrated</small>
+        </aside>
+      </div>
+    </section>
+
+    <section id="performance" class="section container" aria-labelledby="performance-title">
+      <div class="section-heading">
+        <p class="eyebrow">PERFORMANCE</p>
+        <h2 id="performance-title">Every byte has a job.</h2>
+        <p>Performance-focused choices help the page feel quick and reliable.</p>
+      </div>
+      <div class="performance-grid">
+        <div class="metric"><strong>01</strong><h3>Lean assets</h3><p>No heavy external frameworks or unnecessary media.</p></div>
+        <div class="metric"><strong>02</strong><h3>Efficient CSS</h3><p>Reusable classes reduce repeated declarations and keep the stylesheet maintainable.</p></div>
+        <div class="metric"><strong>03</strong><h3>Responsive layout</h3><p>CSS Grid and Flexbox reduce layout complexity across screen sizes.</p></div>
+        <div class="metric"><strong>04</strong><h3>Fast rendering</h3><p>Simple DOM structure and a preloaded stylesheet help the browser render efficiently.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta-section" aria-labelledby="cta-title">
+      <div class="container cta">
+        <div>
+          <p class="eyebrow">KEEP IMPROVING</p>
+          <h2 id="cta-title">Make the web colorful, quick and welcoming.</h2>
+          <p>Performance and accessibility are practical skills that improve every project.</p>
+        </div>
+        <a class="button light" href="#home">Back to top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>VividWeb</strong> — Week 4 Web Performance & Accessibility Project</p>
+      <p>Built with semantic HTML5 and optimized CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
